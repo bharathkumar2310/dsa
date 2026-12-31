@@ -1,6 +1,10 @@
 package dsa.dp;
 
 // same as L25_Longest_Common_SubSequence
+// total deletions  = n - Longest common subsequence
+// total insertions = m - Longest common subsequence
+// min operations = total deletions + total insertions = n + m - 2 * Longest common subsequence
+
 
 public class L30_Min_Insertion_And_Deletion_To_Convert_String_A_String_B {
     public int minOperations(String text1, String text2) {

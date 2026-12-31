@@ -1,7 +1,7 @@
 package dsa.dp;
 
 // same as L25_Longest_Common_SubSequence
-
+// n - Longest palindromic subsequnce
 public class L29_Min_Insertions_to_Make_String_Palindrome {
     public int minInsertions(String text1) {
         StringBuilder build = new StringBuilder(text1);
